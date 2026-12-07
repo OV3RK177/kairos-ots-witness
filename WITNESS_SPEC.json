@@ -1,0 +1,8 @@
+{
+  "schema": "kairos.blinded_ots_witness.v1",
+  "stream_id": "KAIROS-SEAL-STREAM-20261203-A",
+  "created_utc": "2026-12-07T23:09:24.685130+00:00",
+  "salt_sha256": "e45c3fdc0881494412d46702b9333b41d157cdd25a51af608f7e754b37e03c68",
+  "genesis_prev_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+  "commitment_formula": "SHA256_HEX(utf8(witness_salt + \":\" + stream_id + \":\" + str(seq) + \":\" + prev_commitment + \":\" + merkle_root))"
+}
