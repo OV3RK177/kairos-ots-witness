@@ -1,0 +1,121 @@
+{
+  "schema": "kairos.v6_1_1.prereg_addendum.v1",
+  "title": "Day-4 Pre-Registered Primary Arm Designation (Zero Multiple-Testing / Winner-Picking Lock)",
+  "sealed_day_index": 4,
+  "trial_id": "kairos-race-pace-shadow-20261203-v6.1.1-live-risk",
+  "trial_start_utc": "2026-12-04T04:38:14+00:00",
+  "first_tick_utc": "2026-12-04T04:38:14+00:00",
+  "trial_end_gate_utc": "2027-02-02T00:00:00+00:00",
+  "addendum_created_utc": "2026-12-07T23:10:03.495377+00:00",
+  "primary_candidate_arm": "kairos_real_v6_base",
+  "mandatory_stress_companion_arm": "kairos_real_v6_stress",
+  "binding_evaluation_rule": "Headline 60-day institutional evaluation MUST judge exclusively kairos_real_v6_base paired alongside its mandatory 2x-slippage/latency companion kairos_real_v6_stress. None of the remaining 20 diagnostic arms or negative controls may be substituted ex-post as the primary strategy.",
+  "diagnostic_ablations_and_negative_controls": {
+    "kairos_real_v6_tight25_base": {
+      "role": "risk_budget_variant_ablation (25% DD cap variant)",
+      "eligible_for_headline_promotion": false
+    },
+    "kairos_real_v6_crypto_only_base": {
+      "role": "sleeve_isolation_benchmark (crypto sleeves without FX waterfall)",
+      "eligible_for_headline_promotion": false
+    },
+    "tier_adaptive_crypto_fx_base": {
+      "role": "tier_adaptive_allocation_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "tier_adaptive_crypto_fx_stress": {
+      "role": "tier_adaptive_allocation_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "tier_adaptive_cash_pullout_base": {
+      "role": "tier_adaptive_allocation_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "tier_adaptive_crypto_only_base": {
+      "role": "tier_adaptive_allocation_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "tier_adaptive_hl_only_v4_base": {
+      "role": "tier_adaptive_allocation_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "fx_deliv16_carry_oil_base": {
+      "role": "standalone_sleeve_benchmark (16-pair deliverable FX CarryTrend + Oil-FX only)",
+      "eligible_for_headline_promotion": false
+    },
+    "hyb_v3mc_fl2p5x_base": {
+      "role": "hybrid_sleeve_stop_policy_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "hyb_v3mc_fl2p5x_stress": {
+      "role": "hybrid_sleeve_stop_policy_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "hyb_v3mc_fl2p0x_nostop": {
+      "role": "hybrid_sleeve_stop_policy_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "hyb_v3mc_fl2p0x_pause48h": {
+      "role": "hybrid_sleeve_stop_policy_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "flush_2p5x_only_base": {
+      "role": "single_subsleeve_isolation_benchmark",
+      "eligible_for_headline_promotion": false
+    },
+    "prime_5x_only_base": {
+      "role": "unguarded_high_leverage_negative_control",
+      "eligible_for_headline_promotion": false
+    },
+    "core_v3mc_075x_base": {
+      "role": "single_subsleeve_isolation_benchmark",
+      "eligible_for_headline_promotion": false
+    },
+    "dag_4x_guarded_base": {
+      "role": "single_subsleeve_isolation_benchmark",
+      "eligible_for_headline_promotion": false
+    },
+    "cppi72_stagger4h_base": {
+      "role": "cppi_cadence_and_regime_parameter_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "cppi72_stagger4h_stress": {
+      "role": "cppi_cadence_and_regime_parameter_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "cppi72_btcreg_v3mc_base": {
+      "role": "cppi_cadence_and_regime_parameter_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "cppi72_btcreg_v3mc_stress": {
+      "role": "cppi_cadence_and_regime_parameter_ablation",
+      "eligible_for_headline_promotion": false
+    }
+  },
+  "code_immutability_anchor": {
+    "sha256sums_digest": "c1b473494b3d1791991383f797cba311fd616be018e366f6a7225ce54760487e",
+    "frozen_file_count": 15,
+    "frozen_files_sha256": {
+      "market_data.py": "7b5fa6e92a593bf7456ddee7069359881ec838cd5c5485d411668a1dcafc42c8",
+      "rebuild_dag.py": "b034e3c91c8637447b6f7c316f79cdfe2e4062e7adab4206ebb5b7fe9fce284d",
+      "signals_and_dag.py": "4ddee00360b4e8aafa387021453699397eefdbb568f70fec1518bd1af2f2c01e",
+      "fx_data.py": "fa7070fe0c36577d8f32c72f3cd75ac0a14342204a3ef3026571073c6bfaf534",
+      "multi_venue.py": "460df0410d302aeb1da15ac1611b4e208742f97b9b57e7043a9ac609284ed917",
+      "engine.py": "12805dffe24120f28c7428f69f63274c8a75fcb82add1addc09cae440940f864",
+      "arms.py": "5f8fccca939c91ad802311646d95097242105f243e3178360aafc09c4a29761a",
+      "shadow_race_pace.py": "8821b5375de946f09be7d51b4c5b149227a0b66c59d9e742721afecf8fe0012d",
+      "report.py": "409856036ed543769879f8b3181e8b9113a3b87a08b1c232f7cd7b2c9f8f1b6b",
+      "simulate_live_faithful.py": "46dc8b04d8fdb5962f61fc179e5b7100dc5882659800732cf0ff5d5bcebda3a6",
+      "daily_seed.npz": "217c88f9a126d7e207f1418cfe8556a215ca89b9751c71193c3fdbf6c88f0d61",
+      "dag_source_hashes.json": "8159298a56bbf53f5600081a3e0e67b2629545126ab0a8bab3e7f2ae852f9003",
+      "POLICY.json": "a308cf370444801c3e7c18482fd35fb93b26935d299116b605b69057d508b925",
+      "LIVE_FAITHFUL_SIM_20261203.json": "31be1abc722501149a26ac2612c769ba9f4507f4ae44b534d15b7b47493764d8",
+      "manifest.json": "e35e12604070598cb33d4e6756430582b58075ff22b7b026d4e689e5b0fc0a84"
+    }
+  },
+  "anti_equivocation_witness": {
+    "public_witness_stream_id": "KAIROS-SEAL-STREAM-20261203-A",
+    "public_witness_repo": "https://github.com/OV3RK177/kairos-ots-witness",
+    "salt_sha256": "e45c3fdc0881494412d46702b9333b41d157cdd25a51af608f7e754b37e03c68"
+  }
+}
