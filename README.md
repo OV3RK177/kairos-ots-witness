@@ -39,9 +39,9 @@ python3 verify_public_witness.py
 | Pre-Selected Headline Arms | `kairos_real_v6_base` + `kairos_real_v6_stress` |
 | Excluded Controls | All remaining 20 arms (`eligible_for_headline_promotion: false`) |
 | Frozen Files (`15/15` SHA-256) | `SHA256SUMS.frozen` = `c1b473494b3d1791991383f797cba311fd616be018e366f6a7225ce54760487e` |
-| Seals & Decisions Anchored | `56` Merkle seals (`50` BTC-confirmed), `146` hourly decisions, `14` intra-hour risk events |
+| Seals & Decisions Anchored | `56` Merkle seals (`54` BTC-confirmed), `146` hourly decisions, `14` intra-hour risk events |
 | Genesis Seal (`seq=1`) | Merkle `01c44a71271c66c5307a9900617f445ade1b6246cd664456c9ac59fe09bbd0d2` -> BTC Block [979212](https://mempool.space/block/0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f) (`0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f`) |
-| Latest Confirmed Seal (`seq=50`) | Merkle `6aa860d9adedb598b54682e2e54a9586fb43f520afd6ec1f992625dd2a2dd1d5` -> BTC Block [979485](https://mempool.space/block/00000000000000000000e2a3542ead390f916be881250c061bb94e65da06e0c0) (`00000000000000000000e2a3542ead390f916be881250c061bb94e65da06e0c0`) |
+| Latest Confirmed Seal (`seq=54`) | Merkle `4b0cb72a59e549ff1a28d22091867e28d24e992625b3bbd7b46b533a4746449e` -> BTC Block [979509](https://mempool.space/block/00000000000000000001874dc390e6f107ba350005f508697eda9cce8aeefde0) (`00000000000000000001874dc390e6f107ba350005f508697eda9cce8aeefde0`) |
 
 ## 2. Live 22-Arm Out-of-Sample Leaderboard — Tick `146` (`2026-12-10T06:07:09+00:00`)
 
@@ -96,10 +96,10 @@ Full unbroken history (`seq=1..N`): [`public_oos/seal_chain.jsonl`](public_oos/s
 | 48 | `2026-12-09T22:06:51Z` | 138 | `af68c2d49492593b2ef29f4633f71bc9584c1cfad62a0ad9de2a1ef58d5f4bfa` | 1.637 / 0.0 | [979477](https://mempool.space/block/0000000000000000000195efa776728839d7e9cdada769c6cbfdb2a1d866db3e) | `0000000000000000000195efa776728839d7e9cdada769c6cbfdb2a1d866db3e` |
 | 49 | `2026-12-09T23:07:16Z` | 139 | `8c2177191f45025ae20b5ea34c904ad50d5158848070c31a36f6ce719bb3ed41` | 1.649 / 0.093 | [979483](https://mempool.space/block/00000000000000000001238a2011e80ef1bd55278d308b284eb8b994956111f3) | `00000000000000000001238a2011e80ef1bd55278d308b284eb8b994956111f3` |
 | 50 | `2026-12-10T00:09:08Z` | 140 | `6aa860d9adedb598b54682e2e54a9586fb43f520afd6ec1f992625dd2a2dd1d5` | 3.922 / 0.351 | [979485](https://mempool.space/block/00000000000000000000e2a3542ead390f916be881250c061bb94e65da06e0c0) | `00000000000000000000e2a3542ead390f916be881250c061bb94e65da06e0c0` |
-| 51 | `2026-12-10T01:07:10Z` | 141 | `a8266ba790b7a3f69db5a4283ae8d8cb43339f8ed91ec52bd91e84e71bb39e22` | 6.855 / 0.419 | pending | `stamped_to_ots_calendars_pending_block` |
-| 52 | `2026-12-10T02:07:18Z` | 142 | `72ea3e825015eb2b497eb4b1441bd7607e35b4da95553bf316d71d6a94f29997` | 2.956 / 0.592 | pending | `stamped_to_ots_calendars_pending_block` |
-| 53 | `2026-12-10T03:07:12Z` | 143 | `acff33e7fba0b915b26cb3bf3e672d08eeac292102c9e3a8b24bc798782ec379` | 3.45 / 0.138 | pending | `stamped_to_ots_calendars_pending_block` |
-| 54 | `2026-12-10T04:07:10Z` | 144 | `4b0cb72a59e549ff1a28d22091867e28d24e992625b3bbd7b46b533a4746449e` | 1.842 / 0.186 | pending | `stamped_to_ots_calendars_pending_block` |
+| 51 | `2026-12-10T01:07:10Z` | 141 | `a8266ba790b7a3f69db5a4283ae8d8cb43339f8ed91ec52bd91e84e71bb39e22` | 6.855 / 0.419 | [979497](https://mempool.space/block/00000000000000000000b5f885d875c1c7a00b6fcf4b4f988e1420bbe0e6a28e) | `00000000000000000000b5f885d875c1c7a00b6fcf4b4f988e1420bbe0e6a28e` |
+| 52 | `2026-12-10T02:07:18Z` | 142 | `72ea3e825015eb2b497eb4b1441bd7607e35b4da95553bf316d71d6a94f29997` | 2.956 / 0.592 | [979500](https://mempool.space/block/00000000000000000000b88255c6445d177596c7ed793c196c0921431e69d24f) | `00000000000000000000b88255c6445d177596c7ed793c196c0921431e69d24f` |
+| 53 | `2026-12-10T03:07:12Z` | 143 | `acff33e7fba0b915b26cb3bf3e672d08eeac292102c9e3a8b24bc798782ec379` | 3.45 / 0.138 | [979500](https://mempool.space/block/00000000000000000000b88255c6445d177596c7ed793c196c0921431e69d24f) | `00000000000000000000b88255c6445d177596c7ed793c196c0921431e69d24f` |
+| 54 | `2026-12-10T04:07:10Z` | 144 | `4b0cb72a59e549ff1a28d22091867e28d24e992625b3bbd7b46b533a4746449e` | 1.842 / 0.186 | [979509](https://mempool.space/block/00000000000000000001874dc390e6f107ba350005f508697eda9cce8aeefde0) | `00000000000000000001874dc390e6f107ba350005f508697eda9cce8aeefde0` |
 | 55 | `2026-12-10T05:07:21Z` | 145 | `680aeaa7746e4ea79e06e502bdbce5e915c34db2f090dfa3e95cfb385cc464a2` | 3.575 / 0.279 | pending | `stamped_to_ots_calendars_pending_block` |
 | 56 | `2026-12-10T06:07:16Z` | 146 | `490bcd5fdc384356a561fcfaebf83f50eff918e8d3ab02e53318a38f6af4e468` | 3.225 / 1.079 | pending | `stamped_to_ots_calendars_pending_block` |
 
