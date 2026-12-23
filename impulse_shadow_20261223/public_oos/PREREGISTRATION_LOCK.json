@@ -1,0 +1,74 @@
+{
+  "schema": "kairos.triad_impulse.prereg_lock.v1",
+  "title": "Kairos Triad + Microstructure Impulse Parallel Shadow Pre-Registration Lock",
+  "stream_id": "KAIROS-SEAL-STREAM-20261223-IMPULSE",
+  "trial_id": "kairos-triad-impulse-shadow-20261223-v1.0",
+  "created_utc": "2026-12-23T03:42:27.281571+00:00",
+  "isolated_from_trial": "kairos-race-pace-shadow-20261203-v6.1.1-live-risk",
+  "governance_note": "Strictly observation-only parallel paper shadow. Nothing launches automatically on any calendar date; any live capital deployment or strategy change runs exclusively on explicit operator decision.",
+  "primary_candidate_arm": "triad_v6_ta18_impulse_base",
+  "mandatory_stress_companion_arm": "triad_v6_ta18_impulse_stress",
+  "binding_evaluation_rule": "Evaluate triad_v6_ta18_impulse_base paired alongside its mandatory 2.2x-cost companion triad_v6_ta18_impulse_stress against matched-T0 control v6_baseline_matched_base and standalone isolation arm impulse_only_base.",
+  "architecture": {
+    "core_sleeve": "CORE_V6 (0.78*ts_trend + 0.22*v3_g + 0.18*liq_carry, daily 00:00Z, 10d/30d/90d dead-zone)",
+    "flush_sleeve": "F_TA_EIGHTH (one-eighth capped 4h oversold reversal, slot_mult=0.3125, max_flush_gross=0.65625, 12h exit, BTC crash hedge)",
+    "impulse_sleeve": {
+      "id": "IMP_V1",
+      "max_slots": 3,
+      "slot_gross_frac_of_cnav": 0.32,
+      "max_gross_frac_of_cnav": 0.9,
+      "same_dir_core_bridge_scale": 0.5,
+      "hold_hours": 18,
+      "stop_loss_range_pct": [
+        2.2,
+        3.8
+      ],
+      "trail_arm_pct": 2.4,
+      "cooldown_hours_after_stop": 6,
+      "gates": {
+        "eligibility": "uv_24h >= $2M, max_leverage >= 5x, mean_spread_30m <= 12 bps, oi_age <= 600s, ofi_n_30m >= 2",
+        "gate1_price_expansion": "break 6h completed high/low, |ret_1h| >= max(1.1%, 1.30*sigma_1h), |ret_4h| >= max(2.0%, 1.75*sigma_1h), non-exhausted |ret_1h| <= 4.5*sigma_1h and |ret_4h| <= 14%",
+        "gate2_contract_oi": "doi_1h >= +0.45% AND doi_4h >= +1.10% (contract-denominated OI expansion)",
+        "gate3_cks_ofi_and_funding": "CKS top-5 OFI mean_z_30m >= max(0.45, q70_24h) or (sum_ofi_30m > 0 & mean_imb_30m >= +0.04) [mirrored short], |funding| <= 0.06%/h",
+        "gate4_breadth_and_btc": ">= 3 of top-12 liquid majors confirming direction (|ret_1h| > 0.35%) and BTC 1h veto (-0.25% long / +0.25% short)"
+      },
+      "early_exit": "OI reversal after >= 2h hold if doi_1h <= -1.0% AND dir*ret_1h <= -0.8%"
+    },
+    "fx_sleeve": "v6_waterfall deliverable 16-pair FX CarryTrend + Oil-FX",
+    "risk_shield": "HWM_V6_MAIN (floor=0.825, full_dd=0.040, pilot=0.13, shock_hr_loss=0.072, pos_stop_pct=0.35, cppi_step_ratio=0.80, halt_dd=0.30)"
+  },
+  "arms": {
+    "triad_v6_ta18_impulse_base": {
+      "role": "pre_registered_primary_triad",
+      "eligible_for_headline_promotion": true
+    },
+    "triad_v6_ta18_impulse_stress": {
+      "role": "pre_registered_stress_triad",
+      "eligible_for_headline_promotion": true
+    },
+    "triad_crypto_only_base": {
+      "role": "triad_crypto_only_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "v6_plus_impulse_base": {
+      "role": "v6_plus_impulse_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "v6_plus_impulse_stress": {
+      "role": "v6_plus_impulse_stress_ablation",
+      "eligible_for_headline_promotion": false
+    },
+    "impulse_only_base": {
+      "role": "standalone_impulse_isolation_base",
+      "eligible_for_headline_promotion": false
+    },
+    "impulse_only_stress": {
+      "role": "standalone_impulse_isolation_stress",
+      "eligible_for_headline_promotion": false
+    },
+    "v6_baseline_matched_base": {
+      "role": "matched_t0_v6_control",
+      "eligible_for_headline_promotion": false
+    }
+  }
+}
