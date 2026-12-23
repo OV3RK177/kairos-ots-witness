@@ -70,3 +70,4 @@
 {"block_hash":"0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0","block_height":981332,"block_timestamp":1798048887,"merkle_root":"49ae1986493ac4e578678b5b474395b236fb69ca27d9b1121ebcb354d803daa2","seq":70,"status":"confirmed"}
 {"block_hash":"0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0","block_height":981332,"block_timestamp":1798048887,"merkle_root":"3b0ebca4474b93f3f2dbb164593f75b86093a619e9f46bc56f8f12d20d0b5728","seq":71,"status":"confirmed"}
 {"block_hash":"0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0","block_height":981332,"block_timestamp":1798048887,"merkle_root":"963780610df61f321a3514c0820896fca56e9193c73bcefcdfee323f0c5a60f8","seq":72,"status":"confirmed"}
+{"block_hash":"0000000000000000000096fd238d7a0794640e866957b4e81d4cfe1d4815f73a","block_height":981335,"block_timestamp":1798050473,"merkle_root":"04939023d8eef1cc13b1ea60a1f2e870614d3084717c15863c5e719d7e764dac","seq":73,"status":"confirmed"}
