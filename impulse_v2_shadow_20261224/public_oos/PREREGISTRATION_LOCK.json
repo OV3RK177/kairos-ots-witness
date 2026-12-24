@@ -1,0 +1,28 @@
+{
+  "schema": "kairos.preregistration_lock.v2",
+  "release": "kairos-triad-impulse-v2-shadow-20261224-v2.0",
+  "stream_id": "KAIROS-SEAL-STREAM-20261224-TRIAD-V2",
+  "locked_utc": "2026-12-24T22:02:23.980226+00:00",
+  "governance": "February 6, 2027 is strictly a frozen observation checkpoint. Zero automatic deployment.",
+  "imp_v2_config": {
+    "max_slots": 3,
+    "slot_gross": 0.32,
+    "max_gross": 0.9,
+    "hold_hours": 18,
+    "cool_hours": 6,
+    "trail_arm": 0.024,
+    "trail_drop_min": 0.011,
+    "trail_drop_frac": 0.45,
+    "stop_min": 0.022,
+    "stop_max": 0.038
+  },
+  "gate_spec": {
+    "rolling_price": "oi_fast markPx at now-3600s / now-14400s (fallback bars[-2].close / bars[-5].close)",
+    "breakout_box": "bars[-7:-1] prior 6 completed hours",
+    "liquidity": "in top12 by uv_24h AND uv_24h >= $15M AND mean_spr_30m <= 12 bps AND maxlev >= 5x",
+    "oi_gate": "doi_1h >= 0.0045 AND doi_4h >= 0.0110",
+    "trend_gate": "Long: core_trend > 0 & btc_core_trend >= -0.02; Short: core_trend < 0 & btc_core_trend <= +0.02"
+  },
+  "evidence_dossier": "IMPULSE_V2_REPAIR_REPORT_20261224.json",
+  "frozen_local_prereg_sha256": "acfaf3c2f83219df37cf203b76efdf2c69e95fa503dc053ce606532bafe4f5f6"
+}
