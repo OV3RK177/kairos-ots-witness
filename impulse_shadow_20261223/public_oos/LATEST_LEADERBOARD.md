@@ -2,9 +2,9 @@
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261223-IMPULSE`
 - **Latest Tick**: `T99` (`2026-12-27T15:07:33+00:00`)
-- **Seals**: `456` total (`452` Bitcoin-confirmed, `4` pending)
-- **Latest Merkle Root**: `92095dd6b8d995483e10c3d9d58aebe16ac6ac71b0ba3737b661a0f3120ce16a`
-- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=12`, `breadth_up=3/12`, `breadth_dn=1/12`, `candidates=0`
+- **Seals**: `457` total (`452` Bitcoin-confirmed, `5` pending)
+- **Latest Merkle Root**: `01bdf948a75975551655317baa34ebc97c57ef75b34338f274dec02a5b7b9529`
+- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=12`, `breadth_up=2/12`, `breadth_dn=1/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
