@@ -10,9 +10,9 @@
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
 | `impulse_only_base` | — | \$999.74 | -0.03% | 0.48% | \$640.68 | 2 | 2 | False |
 | `impulse_only_stress` | — | \$999.43 | -0.06% | 0.48% | \$640.68 | 2 | 2 | False |
-| `v6_baseline_matched_base` | — | \$968.66 | -3.13% | 8.05% | \$3,382.71 | 0 | 0 | False |
-| `triad_v6_ta18_impulse_base` | — | \$968.49 | -3.15% | 8.05% | \$3,753.20 | 2 | 2 | False |
-| `v6_plus_impulse_base` | — | \$968.49 | -3.15% | 8.05% | \$3,753.20 | 2 | 2 | False |
-| `triad_crypto_only_base` | — | \$961.56 | -3.84% | 8.50% | \$1,927.15 | 2 | 2 | False |
-| `triad_v6_ta18_impulse_stress` | — | \$961.23 | -3.88% | 8.60% | \$3,627.01 | 2 | 2 | False |
-| `v6_plus_impulse_stress` | — | \$961.23 | -3.88% | 8.60% | \$3,627.01 | 2 | 2 | False |
+| `v6_baseline_matched_base` | — | \$968.66 | -3.13% | 8.24% | \$3,391.06 | 0 | 0 | False |
+| `triad_v6_ta18_impulse_base` | — | \$968.49 | -3.15% | 8.42% | \$3,763.11 | 2 | 2 | False |
+| `v6_plus_impulse_base` | — | \$968.49 | -3.15% | 8.42% | \$3,763.11 | 2 | 2 | False |
+| `triad_crypto_only_base` | — | \$961.56 | -3.84% | 8.84% | \$1,932.10 | 2 | 2 | False |
+| `triad_v6_ta18_impulse_stress` | — | \$961.23 | -3.88% | 8.95% | \$3,636.12 | 2 | 2 | False |
+| `v6_plus_impulse_stress` | — | \$961.23 | -3.88% | 8.95% | \$3,636.12 | 2 | 2 | False |
