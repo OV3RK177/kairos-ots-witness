@@ -2,17 +2,17 @@
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261223-IMPULSE`
 - **Latest Tick**: `T120` (`2026-12-28T13:08:03+00:00`)
-- **Seals**: `547` total (`540` Bitcoin-confirmed, `7` pending)
-- **Latest Merkle Root**: `4442881803b086001a7634c765d48442afea316b0d89f1e5add7048c2a7a4d57`
+- **Seals**: `548` total (`540` Bitcoin-confirmed, `8` pending)
+- **Latest Merkle Root**: `832053fc7ad840ca657b26937803593cc713f93f4c20e9ed2940cb76a63f74bb`
 - **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=17`, `breadth_up=7/12`, `breadth_dn=0/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
-| `impulse_only_base` | — | \$1,011.85 | +1.18% | 0.58% | \$632.73 | 2 | 2 | False |
-| `impulse_only_stress` | — | \$1,011.54 | +1.15% | 0.58% | \$632.73 | 2 | 2 | False |
-| `v6_plus_impulse_base` | — | \$998.66 | -0.13% | 8.60% | \$4,071.52 | 2 | 2 | False |
-| `triad_v6_ta18_impulse_base` | — | \$995.33 | -0.47% | 8.60% | \$4,270.24 | 2 | 2 | False |
-| `v6_baseline_matched_base` | — | \$987.81 | -1.22% | 8.38% | \$3,769.21 | 0 | 0 | False |
-| `triad_v6_ta18_impulse_stress` | — | \$986.49 | -1.35% | 9.12% | \$4,146.41 | 2 | 2 | False |
-| `v6_plus_impulse_stress` | — | \$986.28 | -1.37% | 9.12% | \$3,819.75 | 2 | 2 | False |
-| `triad_crypto_only_base` | — | \$985.09 | -1.49% | 9.01% | \$2,526.10 | 2 | 2 | False |
+| `impulse_only_base` | — | \$1,005.83 | +0.58% | 0.75% | \$319.02 | 1 | 2 | False |
+| `impulse_only_stress` | — | \$1,005.34 | +0.53% | 0.77% | \$319.02 | 1 | 2 | False |
+| `v6_plus_impulse_base` | — | \$983.07 | -1.69% | 8.60% | \$3,944.54 | 1 | 2 | False |
+| `triad_v6_ta18_impulse_base` | — | \$981.14 | -1.89% | 8.60% | \$4,147.70 | 1 | 2 | False |
+| `v6_baseline_matched_base` | — | \$973.24 | -2.68% | 8.38% | \$3,353.19 | 0 | 0 | False |
+| `triad_v6_ta18_impulse_stress` | — | \$972.69 | -2.73% | 9.12% | \$4,028.16 | 1 | 2 | False |
+| `triad_crypto_only_base` | — | \$972.14 | -2.79% | 9.01% | \$2,383.21 | 1 | 2 | False |
+| `v6_plus_impulse_stress` | — | \$971.73 | -2.83% | 9.12% | \$3,701.30 | 1 | 2 | False |
