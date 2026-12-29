@@ -8,8 +8,8 @@
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
-| `impulse_only_base` | — | \$1,008.21 | +0.82% | 1.49% | \$638.52 | 2 | 4 | False |
-| `impulse_only_stress` | — | \$1,007.25 | +0.73% | 1.49% | \$638.32 | 2 | 4 | False |
+| `impulse_only_base` | — | \$1,008.21 | +0.82% | 1.54% | \$638.00 | 2 | 4 | False |
+| `impulse_only_stress` | — | \$1,007.25 | +0.73% | 1.54% | \$637.80 | 2 | 4 | False |
 | `v6_plus_impulse_base` | — | \$965.21 | -3.48% | 8.60% | \$4,119.68 | 2 | 4 | False |
 | `triad_v6_ta18_impulse_base` | — | \$961.95 | -3.81% | 8.72% | \$3,999.02 | 2 | 4 | False |
 | `v6_baseline_matched_base` | — | \$960.10 | -3.99% | 9.00% | \$3,668.74 | 0 | 0 | False |
