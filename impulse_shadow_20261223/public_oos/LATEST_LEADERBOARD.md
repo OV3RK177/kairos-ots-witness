@@ -1,18 +1,18 @@
 # Kairos Triad + Microstructure Impulse Shadow (Parallel Live Paper)
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261223-IMPULSE`
-- **Latest Tick**: `T195` (`2026-12-31T20:08:13+00:00`)
-- **Seals**: `980` total (`973` Bitcoin-confirmed, `7` pending)
-- **Latest Merkle Root**: `040ef71a30d12d6487dc7c129a50b0aaca6b9447dafc482e0f245e602573b014`
-- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=17`, `breadth_up=1/12`, `breadth_dn=6/12`, `candidates=0`
+- **Latest Tick**: `T196` (`2026-12-31T21:07:54+00:00`)
+- **Seals**: `981` total (`973` Bitcoin-confirmed, `8` pending)
+- **Latest Merkle Root**: `882a7862f3ee6db90ff23efb21bf67e965c0ed724a8d0c7e3e6269ff15061b5b`
+- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=17`, `breadth_up=0/12`, `breadth_dn=0/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
-| `impulse_only_base` | — | \$959.64 | -4.04% | 5.68% | \$305.85 | 1 | 10 | False |
-| `impulse_only_stress` | — | \$956.70 | -4.33% | 5.88% | \$304.97 | 1 | 10 | False |
-| `v6_baseline_matched_base` | — | \$895.91 | -10.41% | 15.34% | \$1,492.22 | 0 | 0 | False |
-| `triad_crypto_only_base` | — | \$894.67 | -10.53% | 14.96% | \$1,622.27 | 1 | 10 | False |
-| `triad_v6_ta18_impulse_base` | — | \$894.03 | -10.60% | 15.37% | \$2,308.12 | 1 | 10 | False |
-| `triad_v6_ta18_impulse_stress` | — | \$889.44 | -11.06% | 15.62% | \$2,261.12 | 1 | 10 | False |
-| `v6_plus_impulse_base` | — | \$887.36 | -11.26% | 15.98% | \$1,377.54 | 1 | 10 | False |
-| `v6_plus_impulse_stress` | — | \$878.87 | -12.11% | 16.57% | \$1,184.33 | 1 | 10 | False |
+| `impulse_only_base` | — | \$960.24 | -3.98% | 5.68% | \$305.25 | 1 | 10 | False |
+| `impulse_only_stress` | — | \$957.30 | -4.27% | 5.88% | \$304.37 | 1 | 10 | False |
+| `v6_baseline_matched_base` | — | \$895.39 | -10.46% | 15.34% | \$1,491.09 | 0 | 0 | False |
+| `triad_crypto_only_base` | — | \$893.55 | -10.64% | 14.96% | \$1,620.20 | 1 | 10 | False |
+| `triad_v6_ta18_impulse_base` | — | \$893.00 | -10.70% | 15.37% | \$2,306.12 | 1 | 10 | False |
+| `triad_v6_ta18_impulse_stress` | — | \$888.43 | -11.16% | 15.62% | \$2,259.17 | 1 | 10 | False |
+| `v6_plus_impulse_base` | — | \$887.04 | -11.30% | 15.98% | \$1,376.46 | 1 | 10 | False |
+| `v6_plus_impulse_stress` | — | \$878.64 | -12.14% | 16.57% | \$1,183.50 | 1 | 10 | False |
