@@ -39,35 +39,35 @@ python3 verify_public_witness.py
 | Pre-Selected Headline Arms | `kairos_real_v6_base` + `kairos_real_v6_stress` |
 | Excluded Controls | All remaining 20 arms (`eligible_for_headline_promotion: false`) |
 | Frozen Files (`15/15` SHA-256) | `SHA256SUMS.frozen` = `c1b473494b3d1791991383f797cba311fd616be018e366f6a7225ce54760487e` |
-| Seals & Decisions Anchored | `559` Merkle seals (`559` BTC-confirmed), `635` hourly decisions, `32` intra-hour risk events |
+| Seals & Decisions Anchored | `560` Merkle seals (`559` BTC-confirmed), `636` hourly decisions, `32` intra-hour risk events |
 | Genesis Seal (`seq=1`) | Merkle `01c44a71271c66c5307a9900617f445ade1b6246cd664456c9ac59fe09bbd0d2` -> BTC Block [979212](https://mempool.space/block/0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f) (`0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f`) |
 | Latest Confirmed Seal (`seq=559`) | Merkle `87273bf504644276831a9fb934aae65fe4bf4f901cef92b541c98f9c80ce3dd8` -> BTC Block [982491](https://mempool.space/block/00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a) (`00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a`) |
 
-## 2. Live 22-Arm Out-of-Sample Leaderboard — Tick `635` (`2026-12-31T17:06:47+00:00`)
+## 2. Live 22-Arm Out-of-Sample Leaderboard — Tick `636` (`2026-12-31T19:10:23+00:00`)
 
 | Rank | Arm | Selection Role | Closed NAV | Ret % | Max DD % | CPPI `c` | Gross `$` | Crypto `$` | FX `$` | Fees `$` | Funding `$` | Stops | Blocked | Halted |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | `tier_adaptive_crypto_only_base` | `tier_adaptive_allocation_ablation` | 1252.29 | +25.23% | 14.49% | 1.000 | 5940.38 | 1252.29 | 0.00 | 13.20 | 22.19 | 0 | 390 | FALSE |
-| 2 | `tier_adaptive_crypto_fx_base` | `tier_adaptive_allocation_ablation` | 1246.72 | +24.67% | 13.77% | 1.000 | 6416.98 | 1189.29 | 57.43 | 13.45 | 22.34 | 0 | 338 | FALSE |
-| 3 | `tier_adaptive_crypto_fx_stress` | `tier_adaptive_allocation_ablation` | 1227.88 | +22.79% | 13.54% | 1.000 | 4614.68 | 1171.26 | 56.62 | 21.25 | 21.48 | 0 | 280 | FALSE |
-| 4 | `fx_deliv16_carry_oil_base` | `standalone_sleeve_benchmark (16-pair deliverable FX CarryTrend + Oil-FX only)` | 1148.65 | +14.87% | 7.45% | 1.000 | 14946.79 | 0.00 | 1148.65 | 14.44 | 24.68 | 0 | 0 | FALSE |
-| 5 | `tier_adaptive_cash_pullout_base` | `tier_adaptive_allocation_ablation` | 1122.55 | +12.26% | 12.68% | 1.000 | 5888.01 | 1065.12 | 57.43 | 9.32 | 19.44 | 0 | 407 | FALSE |
-| 6 | `kairos_real_v6_crypto_only_base` | `sleeve_isolation_benchmark (crypto sleeves without FX waterfall)` | 1083.88 | +8.39% | 16.79% | 0.025 | 44.14 | 1083.88 | 0.00 | 5.23 | 12.04 | 0 | 517 | FALSE |
-| 7 | **`kairos_real_v6_base`** | **PRIMARY (Pre-Reg)** | 1060.59 | +6.06% | 17.79% | 0.027 | 518.18 | 903.50 | 157.09 | 7.48 | 14.01 | 0 | 442 | FALSE |
-| 8 | **`kairos_real_v6_stress`** | **STRESS (Pre-Reg)** | 1058.32 | +5.83% | 17.87% | 0.027 | 505.55 | 903.21 | 155.10 | 15.95 | 13.56 | 0 | 598 | FALSE |
-| 9 | `kairos_real_v6_tight25_base` | `risk_budget_variant_ablation (25% DD cap variant)` | 1045.55 | +4.56% | 15.60% | 0.024 | 473.69 | 889.14 | 156.41 | 6.47 | 11.75 | 0 | 567 | FALSE |
-| 10 | `tier_adaptive_hl_only_v4_base` | `tier_adaptive_allocation_ablation` | 1041.81 | +4.18% | 17.13% | 1.000 | 5448.82 | 984.38 | 57.43 | 14.98 | 16.82 | 2 | 440 | FALSE |
-| 11 | `dag_4x_guarded_base` | `single_subsleeve_isolation_benchmark` | 1039.70 | +3.97% | 16.04% | 1.000 | 3602.23 | 1039.70 | 0.00 | 44.86 | 14.96 | 0 | 152 | FALSE |
-| 12 | `cppi72_btcreg_v3mc_stress` | `cppi_cadence_and_regime_parameter_ablation` | 1039.44 | +3.94% | 19.17% | 1.000 | 2413.64 | 1039.44 | 0.00 | 28.07 | 18.74 | 0 | 349 | FALSE |
-| 13 | `hyb_v3mc_fl2p5x_base` | `hybrid_sleeve_stop_policy_ablation` | 1037.56 | +3.76% | 18.83% | 1.000 | 2278.82 | 1037.56 | 0.00 | 16.28 | 17.38 | 0 | 303 | FALSE |
-| 14 | `flush_2p5x_only_base` | `single_subsleeve_isolation_benchmark` | 1028.99 | +2.90% | 18.84% | 1.000 | 1853.84 | 1028.99 | 0.00 | 11.34 | 11.17 | 0 | 0 | FALSE |
-| 15 | `core_v3mc_075x_base` | `single_subsleeve_isolation_benchmark` | 1007.14 | +0.71% | 2.93% | 1.000 | 401.74 | 1007.14 | 0.00 | 5.04 | 6.60 | 0 | 271 | FALSE |
-| 16 | `hyb_v3mc_fl2p5x_stress` | `hybrid_sleeve_stop_policy_ablation` | 1001.97 | +0.20% | 19.44% | 1.000 | 1935.68 | 1001.97 | 0.00 | 28.31 | 16.79 | 0 | 335 | FALSE |
-| 17 | `cppi72_btcreg_v3mc_base` | `cppi_cadence_and_regime_parameter_ablation` | 989.56 | -1.04% | 25.34% | 1.000 | 3216.94 | 989.56 | 0.00 | 15.75 | 16.10 | 0 | 365 | FALSE |
-| 18 | `hyb_v3mc_fl2p0x_nostop` | `hybrid_sleeve_stop_policy_ablation` | 901.31 | -9.87% | 31.67% | 1.000 | 1809.21 | 901.31 | 0.00 | 12.58 | 13.41 | 0 | 394 | FALSE |
-| 19 | `hyb_v3mc_fl2p0x_pause48h` | `hybrid_sleeve_stop_policy_ablation` | 872.03 | -12.80% | 26.06% | 1.000 | 1768.57 | 872.03 | 0.00 | 10.65 | 12.94 | 0 | 384 | FALSE |
-| 20 | `cppi72_stagger4h_stress` | `cppi_cadence_and_regime_parameter_ablation` | 772.25 | -22.78% | 26.67% | 1.000 | 282.94 | 772.25 | 0.00 | 14.65 | 4.87 | 0 | 0 | FALSE |
-| 21 | `cppi72_stagger4h_base` | `cppi_cadence_and_regime_parameter_ablation` | 756.88 | -24.31% | 27.14% | 1.000 | 333.77 | 756.88 | 0.00 | 5.95 | 6.03 | 0 | 0 | FALSE |
+| 1 | `tier_adaptive_crypto_only_base` | `tier_adaptive_allocation_ablation` | 1235.47 | +23.55% | 14.49% | 1.000 | 5935.18 | 1235.47 | 0.00 | 13.20 | 22.23 | 0 | 390 | FALSE |
+| 2 | `tier_adaptive_crypto_fx_base` | `tier_adaptive_allocation_ablation` | 1231.19 | +23.12% | 13.77% | 1.000 | 6412.36 | 1173.54 | 57.65 | 13.45 | 22.37 | 0 | 338 | FALSE |
+| 3 | `tier_adaptive_crypto_fx_stress` | `tier_adaptive_allocation_ablation` | 1217.01 | +21.70% | 13.54% | 1.000 | 4612.62 | 1160.18 | 56.83 | 21.25 | 21.52 | 0 | 280 | FALSE |
+| 4 | `fx_deliv16_carry_oil_base` | `standalone_sleeve_benchmark (16-pair deliverable FX CarryTrend + Oil-FX only)` | 1153.01 | +15.30% | 7.45% | 1.000 | 14946.79 | 0.00 | 1153.01 | 14.44 | 24.68 | 0 | 0 | FALSE |
+| 5 | `tier_adaptive_cash_pullout_base` | `tier_adaptive_allocation_ablation` | 1109.11 | +10.91% | 12.68% | 1.000 | 5884.50 | 1051.46 | 57.65 | 9.32 | 19.48 | 0 | 407 | FALSE |
+| 6 | `kairos_real_v6_crypto_only_base` | `sleeve_isolation_benchmark (crypto sleeves without FX waterfall)` | 1083.87 | +8.39% | 16.79% | 0.025 | 44.08 | 1083.87 | 0.00 | 5.23 | 12.04 | 0 | 517 | FALSE |
+| 7 | **`kairos_real_v6_base`** | **PRIMARY (Pre-Reg)** | 1060.72 | +6.07% | 17.79% | 0.027 | 518.12 | 903.49 | 157.23 | 7.48 | 14.01 | 0 | 442 | FALSE |
+| 8 | **`kairos_real_v6_stress`** | **STRESS (Pre-Reg)** | 1058.44 | +5.84% | 17.87% | 0.027 | 505.49 | 903.20 | 155.24 | 15.95 | 13.56 | 0 | 598 | FALSE |
+| 9 | `kairos_real_v6_tight25_base` | `risk_budget_variant_ablation (25% DD cap variant)` | 1045.62 | +4.56% | 15.60% | 0.024 | 473.75 | 889.09 | 156.53 | 6.47 | 11.76 | 0 | 567 | FALSE |
+| 10 | `dag_4x_guarded_base` | `single_subsleeve_isolation_benchmark` | 1040.07 | +4.01% | 16.04% | 1.000 | 3604.92 | 1040.07 | 0.00 | 44.86 | 15.00 | 0 | 152 | FALSE |
+| 11 | `hyb_v3mc_fl2p5x_base` | `hybrid_sleeve_stop_policy_ablation` | 1035.57 | +3.56% | 18.83% | 1.000 | 2275.74 | 1035.57 | 0.00 | 16.28 | 17.34 | 0 | 303 | FALSE |
+| 12 | `cppi72_btcreg_v3mc_stress` | `cppi_cadence_and_regime_parameter_ablation` | 1033.49 | +3.35% | 19.17% | 1.000 | 2406.60 | 1033.49 | 0.00 | 28.07 | 18.71 | 0 | 349 | FALSE |
+| 13 | `tier_adaptive_hl_only_v4_base` | `tier_adaptive_allocation_ablation` | 1030.13 | +3.01% | 17.13% | 1.000 | 5446.28 | 972.48 | 57.65 | 14.98 | 16.85 | 2 | 440 | FALSE |
+| 14 | `flush_2p5x_only_base` | `single_subsleeve_isolation_benchmark` | 1026.40 | +2.64% | 18.84% | 1.000 | 1851.28 | 1026.40 | 0.00 | 11.34 | 11.15 | 0 | 0 | FALSE |
+| 15 | `core_v3mc_075x_base` | `single_subsleeve_isolation_benchmark` | 1007.77 | +0.78% | 2.93% | 1.000 | 401.29 | 1007.77 | 0.00 | 5.04 | 6.58 | 0 | 271 | FALSE |
+| 16 | `hyb_v3mc_fl2p5x_stress` | `hybrid_sleeve_stop_policy_ablation` | 998.28 | -0.17% | 19.44% | 1.000 | 1930.94 | 998.28 | 0.00 | 28.31 | 16.76 | 0 | 335 | FALSE |
+| 17 | `cppi72_btcreg_v3mc_base` | `cppi_cadence_and_regime_parameter_ablation` | 982.81 | -1.72% | 25.34% | 1.000 | 3209.17 | 982.81 | 0.00 | 15.75 | 16.06 | 0 | 365 | FALSE |
+| 18 | `hyb_v3mc_fl2p0x_nostop` | `hybrid_sleeve_stop_policy_ablation` | 901.16 | -9.88% | 31.67% | 1.000 | 1808.12 | 901.16 | 0.00 | 12.58 | 13.38 | 0 | 394 | FALSE |
+| 19 | `hyb_v3mc_fl2p0x_pause48h` | `hybrid_sleeve_stop_policy_ablation` | 872.00 | -12.80% | 26.06% | 1.000 | 1767.63 | 872.00 | 0.00 | 10.65 | 12.91 | 0 | 384 | FALSE |
+| 20 | `cppi72_stagger4h_stress` | `cppi_cadence_and_regime_parameter_ablation` | 774.13 | -22.59% | 26.67% | 1.000 | 284.83 | 774.13 | 0.00 | 14.65 | 4.87 | 0 | 0 | FALSE |
+| 21 | `cppi72_stagger4h_base` | `cppi_cadence_and_regime_parameter_ablation` | 759.10 | -24.09% | 27.14% | 1.000 | 335.99 | 759.10 | 0.00 | 5.95 | 6.02 | 0 | 0 | FALSE |
 | 22 | `prime_5x_only_base` | `unguarded_high_leverage_negative_control` | 639.29 | -36.07% | 36.07% | 1.000 | 0.00 | 639.29 | 0.00 | 5.71 | 4.82 | 0 | 0 | TRUE |
 
 ## 3. Bitcoin-Anchored Merkle Seals (Genesis + Latest 25)
@@ -77,7 +77,6 @@ Full unbroken history (`seq=1..N`): [`public_oos/seal_chain.jsonl`](public_oos/s
 | Seq | Sealed UTC | Ticks | Merkle Root | Quote Δ bps (Crypto / FX) | BTC Block | Bitcoin Block Header Hash |
 |---:|---|---:|---|---|---:|---|
 | 1 | `2026-12-07T23:11:29Z` | 91 | `01c44a71271c66c5307a9900617f445ade1b6246cd664456c9ac59fe09bbd0d2` | 8.067 / 0.938 | [979212](https://mempool.space/block/0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f) | `0000000000000000000007760076d9bc243795722ab47253b96b385e7fc8366f` |
-| 535 | `2026-12-30T20:07:06Z` | 614 | `c8d490938686dcbb9cc7a3e862019abcc4c0b1bcac543d26b5d9c8ac33794732` | 1.054 / 0.264 | [982351](https://mempool.space/block/000000000000000000015710ba8218f38d05d8121225dfc6e45cb9ab338b991f) | `000000000000000000015710ba8218f38d05d8121225dfc6e45cb9ab338b991f` |
 | 536 | `2026-12-30T21:26:51Z` | 615 | `9b9c5fc1246fec9d52ec1f7fa6333e3b96ad6b21beaf8f1004901d5b38c2da68` | 1.778 / 0.443 | [982361](https://mempool.space/block/0000000000000000000036b2f9eed106e7758f7ccbf9dcfe161877e94d8541e8) | `0000000000000000000036b2f9eed106e7758f7ccbf9dcfe161877e94d8541e8` |
 | 537 | `2026-12-30T22:07:19Z` | 616 | `804b7f65ba900ba13e0e4eeb012b2b05ee11f2d84323134bd802af98177f0381` | 1.8 / 0.0 | [982365](https://mempool.space/block/00000000000000000001e0528969dd4d77f90356511a23f9be50ddfa4f292642) | `00000000000000000001e0528969dd4d77f90356511a23f9be50ddfa4f292642` |
 | 538 | `2026-12-30T23:07:13Z` | 617 | `bd978b82473c19e81e249495969912e9de6aaceb128c7aa500e347b92de95c01` | 5.425 / 0.031 | [982374](https://mempool.space/block/00000000000000000000930b47ce162565f3de831da2b44b0c891c1f4292481c) | `00000000000000000000930b47ce162565f3de831da2b44b0c891c1f4292481c` |
@@ -102,5 +101,6 @@ Full unbroken history (`seq=1..N`): [`public_oos/seal_chain.jsonl`](public_oos/s
 | 557 | `2026-12-31T16:07:09Z` | 634 | `358930b3162237f0f4baf55bdce003d8de6865286a6bb3856c2134ea2aa5036d` | 5.687 / 0.98 | [982484](https://mempool.space/block/000000000000000000003964ef8caa2b6fb3834b72628f8a2a19e23418679beb) | `000000000000000000003964ef8caa2b6fb3834b72628f8a2a19e23418679beb` |
 | 558 | `2026-12-31T17:06:52Z` | 635 | `2ff9565c8bdd7379dad97db282a7c7bcd3009e2be3bbfbc249c6ae56f60ecc7d` | 1.388 / 0.451 | [982491](https://mempool.space/block/00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a) | `00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a` |
 | 559 | `2026-12-31T17:08:24Z` | 635 | `87273bf504644276831a9fb934aae65fe4bf4f901cef92b541c98f9c80ce3dd8` | 9.476 / 0.352 | [982491](https://mempool.space/block/00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a) | `00000000000000000000366b3aebec3b701b0ad837a2312f6a1d05316362a84a` |
+| 560 | `2026-12-31T19:10:29Z` | 636 | `cd3b9a157edf0b271cbf814849e5093981fb3d7f99999fd35ddcb3b1198ffb18` | 0.811 / 0.157 | pending | `stamped_to_ots_calendars_pending_block` |
 
 
