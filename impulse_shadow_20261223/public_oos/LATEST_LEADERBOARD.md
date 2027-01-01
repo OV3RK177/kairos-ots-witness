@@ -2,8 +2,8 @@
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261223-IMPULSE`
 - **Latest Tick**: `T209` (`2027-01-01T13:07:53+00:00`)
-- **Seals**: `1036` total (`1030` Bitcoin-confirmed, `6` pending)
-- **Latest Merkle Root**: `00dd0d4f275a0376deeb90e185b4f88804f67f7e1f4f27e72f56f56463a9e642`
+- **Seals**: `1037` total (`1030` Bitcoin-confirmed, `7` pending)
+- **Latest Merkle Root**: `5ee51b444f6ee7f5665689eb7acb55ace3671ea8bd3a12ea530937bc675fc8ba`
 - **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=15`, `breadth_up=10/12`, `breadth_dn=1/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
@@ -15,4 +15,4 @@
 | `triad_v6_ta18_impulse_stress` | — | \$894.91 | -10.51% | 15.62% | \$1,662.69 | 0 | 10 | False |
 | `v6_baseline_matched_base` | — | \$892.28 | -10.77% | 15.34% | \$1,559.22 | 0 | 0 | False |
 | `v6_plus_impulse_base` | — | \$883.92 | -11.61% | 15.98% | \$1,360.72 | 0 | 10 | False |
-| `v6_plus_impulse_stress` | — | \$875.41 | -12.46% | 16.57% | \$1,175.57 | 0 | 10 | False |
+| `v6_plus_impulse_stress` | — | \$875.41 | -12.46% | 16.62% | \$1,176.64 | 0 | 10 | False |
