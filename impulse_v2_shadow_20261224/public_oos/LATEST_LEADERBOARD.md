@@ -2,9 +2,9 @@
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261224-TRIAD-V2`
 - **Latest Tick**: `T176` (`2027-01-01T15:08:53+00:00`)
-- **Seals**: `406` total (`404` Bitcoin-confirmed, `2` pending)
-- **Latest Merkle Root**: `18c6d25e2c2c5fbe81ef3a56dd07d210f9df816fc517bbe0b67bf05b191e01fc`
-- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=5`, `breadth_up=0/12`, `breadth_dn=12/12`, `candidates=0`
+- **Seals**: `407` total (`404` Bitcoin-confirmed, `3` pending)
+- **Latest Merkle Root**: `5e7970e31288bd7c03b4484d5c1e6022d7d1ed6db7457b8f08f52aedf3793cb5`
+- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=5`, `breadth_up=3/12`, `breadth_dn=1/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
