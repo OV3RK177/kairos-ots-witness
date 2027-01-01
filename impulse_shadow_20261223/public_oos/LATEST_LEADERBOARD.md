@@ -2,17 +2,17 @@
 
 - **Stream ID**: `KAIROS-SEAL-STREAM-20261223-IMPULSE`
 - **Latest Tick**: `T219` (`2027-01-01T23:07:54+00:00`)
-- **Seals**: `1079` total (`1072` Bitcoin-confirmed, `7` pending)
-- **Latest Merkle Root**: `fe89f497e47303365d5428c91ae91b10f7c8e79a8fe171b5fd53deea75dcccd7`
+- **Seals**: `1080` total (`1072` Bitcoin-confirmed, `8` pending)
+- **Latest Merkle Root**: `b1faa820f64813a08731c3ae80ac3c1129d336239021b4a65f7ca31d9854d895`
 - **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=17`, `breadth_up=1/12`, `breadth_dn=9/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
-| `impulse_only_base` | — | \$964.78 | -3.52% | 6.07% | \$295.54 | 1 | 11 | False |
-| `impulse_only_stress` | — | \$961.52 | -3.85% | 6.30% | \$294.58 | 1 | 11 | False |
-| `triad_crypto_only_base` | — | \$932.22 | -6.78% | 14.96% | \$1,359.90 | 1 | 11 | False |
-| `triad_v6_ta18_impulse_base` | — | \$930.67 | -6.93% | 15.37% | \$2,290.67 | 1 | 11 | False |
-| `triad_v6_ta18_impulse_stress` | — | \$922.60 | -7.74% | 15.62% | \$2,195.00 | 1 | 11 | False |
+| `impulse_only_base` | — | \$960.02 | -4.00% | 6.07% | \$0.00 | 0 | 11 | False |
+| `impulse_only_stress` | — | \$956.60 | -4.34% | 6.30% | \$0.00 | 0 | 11 | False |
+| `triad_crypto_only_base` | — | \$930.27 | -6.97% | 14.96% | \$1,266.51 | 0 | 11 | False |
+| `triad_v6_ta18_impulse_base` | — | \$928.53 | -7.15% | 15.37% | \$2,188.83 | 0 | 11 | False |
+| `triad_v6_ta18_impulse_stress` | — | \$920.73 | -7.93% | 15.62% | \$2,100.45 | 0 | 11 | False |
 | `v6_baseline_matched_base` | — | \$919.55 | -8.05% | 15.34% | \$1,627.14 | 0 | 0 | False |
-| `v6_plus_impulse_base` | — | \$908.27 | -9.17% | 15.98% | \$1,587.67 | 1 | 11 | False |
-| `v6_plus_impulse_stress` | — | \$895.63 | -10.44% | 16.67% | \$1,293.84 | 1 | 11 | False |
+| `v6_plus_impulse_base` | — | \$906.62 | -9.34% | 15.98% | \$1,517.92 | 0 | 11 | False |
+| `v6_plus_impulse_stress` | — | \$894.38 | -10.56% | 16.67% | \$1,247.90 | 0 | 11 | False |
