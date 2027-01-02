@@ -4,7 +4,7 @@
 - **Latest Tick**: `T188` (`2027-01-02T03:08:51+00:00`)
 - **Seals**: `431` total (`426` Bitcoin-confirmed, `5` pending)
 - **Latest Merkle Root**: `243ca9f6717fe4f290c72b8f6e3ca79c378c2eac1f103e0c3455bd817e485158`
-- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=6`, `breadth_up=0/12`, `breadth_dn=7/12`, `candidates=0`
+- **Microstructure Sensor**: `oi_ok=47/47`, `ofi_ok=47/47`, `eligible=6`, `breadth_up=0/12`, `breadth_dn=9/12`, `candidates=0`
 
 | Arm | Role | NAV | Return % | Max DD % | Gross | Imp Legs | Imp Entries | Halted |
 |---|---|---:|---:|---:|---:|---:|---:|:---:|
